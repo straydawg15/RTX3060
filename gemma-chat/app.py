@@ -5,7 +5,7 @@ import json
 app = Flask(__name__, static_folder="static")
 
 LLM_URL = "http://100.126.201.48:8002/v1/chat/completions"
-MODEL_NAME = "gemma-4-27b"
+MODEL_NAME = "gemma-4-26b"
 
 
 @app.route("/")
